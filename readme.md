@@ -495,6 +495,7 @@ Once issued, an invoice must be immutable.
 - [Universal Business Language](https://en.wikipedia.org/wiki/Universal_Business_Language) - Most invoicing software can read and write UBL documents (XML) for data transfer.
 
 - [GOBL](https://github.com/invopop/gobl) - 💸 JSON Schema, Open Source Go library, global tax database, with conversion tools, all in one. Invopop sells a managed e-invoicing SaaS implementation on top of the open spec.
+- [EU B2B Compliance & Factur-X API](https://compliance.bltech.tech/) - 💸 Stateless zero-LLM REST API, OpenAPI 3.1 & Remote MCP server for converting PDFs/JSON to hybrid Factur-X PDF/A-3 (EN 16931), validating 31-country EU VAT & live VIES Art. 138 proofs, French INSEE SIRENE KYB, and generating ISO 20022 SEPA `pain.001` XML.
 
 ## Payments
 
