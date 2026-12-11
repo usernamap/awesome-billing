@@ -496,6 +496,8 @@ Once issued, an invoice must be immutable.
 
 - [GOBL](https://github.com/invopop/gobl) - 💸 JSON Schema, Open Source Go library, global tax database, with conversion tools, all in one. Invopop sells a managed e-invoicing SaaS implementation on top of the open spec.
 
+- [EU B2B Compliance & Factur-X 2026 API](https://compliance.bltech.tech) - 💸 Stateless REST API & Remote MCP server for European 2026 e-invoicing (Factur-X PDF/A-3, Peppol BIS 3.0 UBL, XRechnung 3.0, FatturaPA, KSeF, Facturae, Stripe Billing webhooks -> PDF/A-3), live EU VIES Art. 138 VAT proofs, OpenPeppol lookups, and ISO 20022 SEPA `pain.001`/`pain.008`/`camt.053` reconciliation.
+
 ## Payments
 
 - [Whop](https://go.nli.one/billing) - Platform to accept payments, manage subscriptions and sell software, services or digital products worldwide, at competitive fees. Partner link: the sponsor of this list earns a commission from Whop, at no extra cost to you.
